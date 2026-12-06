@@ -23,10 +23,6 @@ dropora/
 └── schematic/         # Hardware schematics
 ```
 
-## Tech Stack
-
-The technologies used by the backend, frontend, and firmware are documented in their respective directories. See the submodule repositories and firmware source files for details.
-
 ## Setup
 
 Clone the repository and its submodules:
